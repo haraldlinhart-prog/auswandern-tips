@@ -11,6 +11,7 @@ import { organizationJsonLd, websiteJsonLd } from '@/lib/seo';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import './globals.css';
 
+import Pan21Counter from './Pan21Counter';
 const display = Fraunces({
   subsets: ['latin'],
   display: 'swap',
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Footer />
         <CookieBanner />
         <AnalyticsRouteChange />
+        <Pan21Counter />
       </body>
     </html>
   );
